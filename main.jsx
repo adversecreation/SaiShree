@@ -3,9 +3,9 @@ import { createRoot } from 'react-dom/client';
 import './style.css';
 
 const links = [
-  ['Google', 'Google Review', import.meta.env.VITE_REVIEW_URL || 'https://www.google.com/maps/search/Sai+Shree+Enterprises'],
+  ['Google', 'Google Review', import.meta.env.VITE_REVIEW_URL || 'https://search.google.com/local/writereview?placeid=ChIJCW5xqBpDfDkRXxYapG_fy0U'],
   ['Instagram', 'Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/explore/search/keyword/?q=Sai%20Shree%20Enterprises'],
-  ['WhatsApp', 'WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/?text=Sai%20Shree%20Enterprises']
+  ['WhatsApp', 'WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/919111844460']
 ];
 
 function Workstation() {
